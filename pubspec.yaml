@@ -1,0 +1,61 @@
+name: log_analyser
+description: FirmGuard — DGCA-compliant secure ArduPilot log analyser with cryptographic verification.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Native desktop/mobile file browsing
+  file_selector: ^1.1.0
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # Crypto — pure Dart Ed25519 + SHA-256
+  cryptography: ^2.7.0
+
+  # Secure key storage
+  flutter_secure_storage: ^9.2.2
+
+  # Map for GPS track
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # PDF report export
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+  # Path utilities
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # Date formatting
+  intl: ^0.19.0
+
+  # Package info (used in About panel, optional)
+  # package_info_plus: ^8.0.0  # uncomment if needed
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - 00000001.BIN
+    - assets/keys/SN-01_log_public.bin
